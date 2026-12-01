@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0
+      http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+    <kcfgfile name=""/>
+    <group name="General">
+        <entry name="title" type="String">
+            <default>Диски и хранилища</default>
+        </entry>
+        <entry name="showTitle" type="Bool">
+            <default>true</default>
+        </entry>
+        <entry name="updateInterval" type="Int">
+            <default>30</default>
+        </entry>
+        <entry name="showPhysical" type="Bool">
+            <default>true</default>
+        </entry>
+        <entry name="showRemovable" type="Bool">
+            <default>true</default>
+        </entry>
+        <entry name="showNetwork" type="Bool">
+            <default>true</default>
+        </entry>
+        <entry name="showBoot" type="Bool">
+            <default>false</default>
+        </entry>
+        <entry name="showUnmountedNetwork" type="Bool">
+            <default>true</default>
+        </entry>
+        <entry name="showPercent" type="Bool">
+            <default>true</default>
+        </entry>
+        <entry name="showUsed" type="Bool">
+            <default>true</default>
+        </entry>
+        <entry name="showTotal" type="Bool">
+            <default>true</default>
+        </entry>
+        <entry name="showFree" type="Bool">
+            <default>true</default>
+        </entry>
+        <entry name="showMountPath" type="Bool">
+            <default>false</default>
+        </entry>
+        <entry name="excludedMounts" type="String">
+            <default></default>
+        </entry>
+        <entry name="s3Quotas" type="String">
+            <default></default>
+        </entry>
+    </group>
+    <group name="Appearance">
+        <entry name="autoScale" type="Bool">
+            <default>true</default>
+        </entry>
+        <entry name="manualScale" type="Int">
+            <default>100</default>
+        </entry>
+        <entry name="showIcons" type="Bool">
+            <default>true</default>
+        </entry>
+        <entry name="showSectionHeaders" type="Bool">
+            <default>true</default>
+        </entry>
+        <entry name="barThickness" type="Int">
+            <default>100</default>
+        </entry>
+        <entry name="barRounded" type="Bool">
+            <default>true</default>
+        </entry>
+        <entry name="physicalColor" type="String">
+            <default>#6c53a6</default>
+        </entry>
+        <entry name="removableColor" type="String">
+            <default>#8da653</default>
+        </entry>
+        <entry name="networkColor" type="String">
+            <default>#53a695</default>
+        </entry>
+        <entry name="warningThreshold" type="Int">
+            <default>85</default>
+        </entry>
+        <entry name="warningColor" type="String">
+            <default>#d49a3a</default>
+        </entry>
+        <entry name="criticalThreshold" type="Int">
+            <default>93</default>
+        </entry>
+        <entry name="criticalColor" type="String">
+            <default>#d9534f</default>
+        </entry>
+    </group>
+</kcfg>
