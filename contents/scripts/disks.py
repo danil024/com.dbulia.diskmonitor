@@ -110,6 +110,10 @@ def parse_df_lines(lines: list[str], show_boot: bool, seen_mounts: set[str], for
         if total <= 0:
             continue
 
+        if used < 0:
+            avail = 0
+            used = total
+
         seen_mounts.add(mount)
         usable = used + avail
         percent = int(round((used / usable) * 100)) if usable > 0 else int(cap_s.rstrip("%") or 0)
@@ -438,7 +442,10 @@ def main() -> None:
             prev = cache.get(mount) or cache.get(source) or {}
             prev_rclone_ts = prev.get("rcloneSizeTs", 0)
             if now - prev_rclone_ts > RCLONE_SIZE_TTL:
-                cfg = rclone_configs.get(mount) or os.path.expanduser("~/.config/rclone/rclone.conf")
+                cfg = rclone_configs.get(mount)
+                user_cfg = os.path.expanduser("~/.config/rclone/rclone.conf")
+                if not cfg or not os.access(cfg, os.R_OK):
+                    cfg = user_cfg
                 sz = get_rclone_size(source, cfg)
                 if sz == "no_perm":
                     if is_fake_total:
